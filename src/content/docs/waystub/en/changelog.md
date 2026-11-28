@@ -3,6 +3,10 @@ title: "What's New"
 description: "What's new in every Waystub release."
 ---
 
+## v1.0.4 *November 28, 2026*
+
+Fixed some known issues.
+
 ## v1.0.3 *November 17, 2026*
 
 More ways to bring your journeys together
