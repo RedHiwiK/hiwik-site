@@ -22,8 +22,8 @@ const app: AppConfig = {
       icon: 'receipt',
       title: { zh: 'AI 截图记账', en: 'Screenshot-to-ledger with AI' },
       body: {
-        zh: '支付宝、微信、银行账单截图交给 AI，金额、时间、分类自动填好，核对一下就能保存；配上快捷指令，不打开 App 也能一键记账。',
-        en: 'Hand Alipay, WeChat or bank screenshots to AI and the amount, time and category are filled in for you. Add the Shortcut and you can log a payment without opening the app.',
+        zh: '支付宝、微信、银行账单截图交给 AI，金额、时间、分类自动填好，核对一下就能保存；配上快捷指令，不打开 App 也能一键记账。Pro 会员还可开启周期总预算与分类额度，记账后实时查看剩余预算。',
+        en: 'Hand Alipay, WeChat or bank screenshots to AI and the amount, time and category are filled in for you. Add the Shortcut to log payments without opening the app. Vitae Pro members can also set overall or category budgets and track what’s left as they spend.',
       },
     },
     {
@@ -54,8 +54,8 @@ const app: AppConfig = {
       icon: 'list-checks',
       title: { zh: '待办', en: 'To-dos' },
       body: {
-        zh: '按分类和优先级整理待办，支持语音速记；快捷指令和小组件让你一句话或一下点击就能添加任务。',
-        en: 'Organise to-dos by category and priority, capture them by voice, and add tasks with a phrase or a tap from Shortcuts and widgets.',
+        zh: '按分类和优先级整理待办，支持循环任务与语音速记；快捷指令和小组件让你一句话或一下点击就能添加任务。',
+        en: 'Organise to-dos by category and priority, with recurring schedules and voice capture. Add tasks with a phrase or a tap from Shortcuts and widgets.',
       },
     },
     {

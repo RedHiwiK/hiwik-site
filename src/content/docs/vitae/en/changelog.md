@@ -3,6 +3,17 @@ title: "What's New"
 description: "What's new in every Vitae release."
 ---
 
+## v2.0.1 *November 30, 2026*
+
+### What's New
+
+- <strong>Recurring to-dos</strong>: schedule a weekly report or monthly rent payment once so each occurrence appears on your calendar. Supports daily, weekly, monthly, or yearly schedules, completing or skipping one at a time, and an optional end date.
+- <strong>Finance budgets (Pro)</strong>: turn on budgets in Settings → Finance to plan spending by week, month, year, or custom dates. Set an overall cycle budget or category and subcategory limits, exclude specific expenses when logging, and track what's left in Finance Stats.
+
+### Fixes
+
+- Fixed an issue that hid some completed to-dos from the calendar. Previously archived completions are visible again on their scheduled dates.
+
 ## v2.0.0 *November 15, 2026*
 
 ### What's New & Improved
