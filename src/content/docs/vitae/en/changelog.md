@@ -3,6 +3,19 @@ title: "What's New"
 description: "What's new in every Vitae release."
 ---
 
+## v2.0.2 *December 4, 2026*
+
+### What's New
+
+- <strong>New Weight Tracking</strong>　Weight tracking is now available in Body. Log and backfill entries manually alongside Apple Health data, with 30-day, 90-day, and all-time trend charts.
+- <strong>New Cycle Tracking</strong>　Cycle Tracking arrives in Body with a calendar view and cycle phase markers. Log periods and flow, backfill past dates, sync with Apple Health, and see predictions for your next period.
+
+### Improvements
+
+- <strong>New Budget Breakdown</strong>　View overall and per-category remaining or overspent progress in Finance Stats, and open any category to review every transaction counted in the current period.
+- <strong>Upgraded To-Do Widget</strong>　Switch between Today and Recent to-dos with optional overdue tasks, distinguish categories with color dots, and jump straight to the matching day or Inbox from any task.
+- <strong>Date-Aware Quick Add</strong>　Creating a to-do from a selected day in To-Dos or Upcoming now automatically fills in that date for smoother scheduling.
+
 ## v2.0.1 *November 30, 2026*
 
 ### What's New
