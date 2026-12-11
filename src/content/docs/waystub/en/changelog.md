@@ -3,6 +3,15 @@ title: "What's New"
 description: "What's new in every Waystub release."
 ---
 
+## v1.0.6 *Submitted for review December 11, 2026*
+
+Fixed an issue that could leave you stuck on the ticket review screen when adding a new ticket to an existing journey.
+
+## v1.0.5 *December 11, 2026*
+
+- More stable: fixed crashes in some situations, and reduced memory use when viewing large photos, making share images and importing.
+- More accurate top routes: Footprint now uses where you actually departed, lists a route after at least two trips, and counts different spellings of the same city together.
+
 ## v1.0.4 *November 28, 2026*
 
 Fixed some known issues.
