@@ -3,6 +3,13 @@ title: "What's New"
 description: "What's new in every Waystub release."
 ---
 
+## v1.0.7 *Submitted for review December 13, 2026*
+
+- Tap a leg of a multi-leg journey to see its ticket. If you saved the original, tap the card below the ticket to open it.
+- Journey notes now show a four-line preview. Tap the expand icon to read the full note. Save and Cancel stay visible while you edit.
+- Swipe across a ticket to flip it, or swipe right from the left edge of the journey screen to go back.
+- When importing or adding photos, swipe across them to select or deselect several at once. Swipe vertically to scroll.
+
 ## v1.0.6 *Submitted for review December 11, 2026*
 
 Fixed an issue that could leave you stuck on the ticket review screen when adding a new ticket to an existing journey.

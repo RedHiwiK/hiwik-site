@@ -20,8 +20,8 @@ const app: AppConfig = {
       icon: 'scan-line',
       title: { zh: '截图导入票据', en: 'Import ticket screenshots' },
       body: {
-        zh: '选一张订票截图，或批量整理多张历史票据，识别后核对并保存。多段旅程可以合并、拆分，导入的原始票据也能随时查看。',
-        en: 'Pick a booking screenshot or import several tickets at once, then review and save. Merge or split journeys and view your saved original tickets whenever you need them.',
+        zh: '选一张订票截图，或批量整理多张历史票据，识别后核对并保存。旅程可以合并或拆分。点选其中一段，就能查看该段票面和保存的原始票据。',
+        en: 'Pick a booking screenshot or import several tickets at once, then review and save. Merge or split journeys. Tap a leg to see its ticket and any saved originals.',
       },
     },
     {
