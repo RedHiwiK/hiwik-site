@@ -10,7 +10,7 @@ description: "What's new in every Waystub release."
 - Swipe across a ticket to flip it, or swipe right from the left edge of the journey screen to go back.
 - When importing or adding photos, swipe across them to select or deselect several at once. Swipe vertically to scroll.
 
-## v1.0.6 *Submitted for review December 11, 2026*
+## v1.0.6 *December 12, 2026*
 
 Fixed an issue that could leave you stuck on the ticket review screen when adding a new ticket to an existing journey.
 
