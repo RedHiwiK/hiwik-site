@@ -3,7 +3,7 @@ title: "What's New"
 description: "What's new in every Waystub release."
 ---
 
-## v1.0.7 *Submitted for review December 13, 2026*
+## v1.0.7 *December 14, 2026*
 
 - Tap a leg of a multi-leg journey to see its ticket. If you saved the original, tap the card below the ticket to open it.
 - Journey notes now show a four-line preview. Tap the expand icon to read the full note. Save and Cancel stay visible while you edit.
