@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-updated: October 9, 2026
+updated: December 21, 2026
 ---
 
 ## Our commitment
@@ -56,9 +56,17 @@ You can revoke any permission at any time in iOS Settings.
 
 ## 5. Third-party services
 
-- **Apple StoreKit**: handles payments. Apple processes the payment; the developer only receives Apple's anonymous transaction notifications (product, amount, country or region) and cannot see your Apple Account or payment information.
+- **Apple StoreKit**: handles payments. Apple processes the payment. The developer receives transaction notifications from Apple (including the transaction ID, product, amount, country or region) and cannot see your Apple Account or payment information.
 - **Apple CloudKit**: syncs data between your devices (if enabled). CloudKit data is stored in your own iCloud account and protected by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 - **The app integrates no other third-party SDKs**, including but not limited to advertising, third-party analytics, push, social login or customer service systems. For anonymous usage statistics, see section 2.
+
+### Optional consent for refund reviews
+
+Consent is off by default and applies to a single active Pro purchase you made. Each renewal requires separate consent. When you open the consent settings, the app sends the transaction signed by Apple to our server to verify your purchase and check your consent status. We store the transaction ID, consent status, version and timestamp. Once you agree, we also record whether you have used a paid feature. This record contains no pet content.
+
+Only when Apple requests information for a refund review of that purchase and your consent is still valid do we tell Apple whether the purchase was delivered, whether a feature overview or free trial was available before purchase and what we recommend. We stop sharing this information when the purchase expires. If we have confirmed that you used a paid feature, we may recommend declining the refund. We do not send Apple detailed usage records or pet content.
+
+You can withdraw consent at any time in the app’s settings. Once our server confirms your withdrawal, it clears the usage flag and retains the transaction ID, withdrawal status and version to prevent old requests from restoring consent. Withdrawal cannot recall information already sent. Declining or withdrawing consent does not affect your Pro benefits or your ability to request a refund. Apple decides whether to issue a refund.
 
 ## 6. Data deletion
 
@@ -68,7 +76,7 @@ You can revoke any permission at any time in iOS Settings.
 
 ## 7. Children's privacy
 
-The app is rated 4+ on the App Store and is suitable for all ages. We only collect the anonymous usage statistics listed in section 2 and no identity information.
+The app is rated 4+ on the App Store and is suitable for all ages. We do not collect names or other identifying information. Sections 2 and 5 explain anonymous usage statistics and optional consent for refund reviews.
 
 ## 8. Changes to this policy
 
