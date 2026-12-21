@@ -5,10 +5,9 @@ description: Every update is about keeping you better company.
 
 ## v2.5.1 *December 2026*
 
-### Choose what to share for refund reviews
+### Launch crash fix
 
-- After purchasing Pro, you can choose whether Tailbook may share information with Apple for refund reviews
-- Sharing is off by default. You can withdraw consent in the app’s settings at any time. Your choice does not affect Pro benefits or your ability to request a refund.
+- Fixed a crash on launch that affected some devices after updating to 2.5.0. Please update as soon as possible without uninstalling the app.
 
 ## v2.4.8 *October 2026*
 
