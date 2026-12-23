@@ -3,6 +3,15 @@ title: What's New
 description: Every update is about keeping you better company.
 ---
 
+## v2.5.2 *December 2026*
+
+### Record and spending totals by tag
+
+- See totals for individual custom tags and switch between time periods more smoothly.
+- Filter by date or type to see how many entries match and how much you spent.
+- Zoom and reposition your background photo for a closer match to the preview.
+- Updated the Privacy Policy and consent notice to explain data protection and how information is used for refund reviews.
+
 ## v2.5.1 *December 2026*
 
 ### Launch crash fix
