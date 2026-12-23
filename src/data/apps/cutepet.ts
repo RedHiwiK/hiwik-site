@@ -60,8 +60,8 @@ const app: AppConfig = {
       icon: 'piggy-bank',
       title: { zh: '花费账本', en: 'Expenses' },
       body: {
-        zh: '按月查看花费和分类占比，也能按自定义标签统计，或按日期、类型筛选记录，查看条数和花费合计。',
-        en: 'See monthly spending by category or totals by custom tag. Filter by date or type to see entry counts and expenses.',
+        zh: '按日期范围查看分类占比，轻点横条回顾每笔花费。自定义标签也能单独统计，趋势图可按周、月或年查看。',
+        en: 'Choose a date range, compare categories and custom tags, and tap a bar to see individual expenses. Explore weekly, monthly or yearly trends.',
       },
     },
     {

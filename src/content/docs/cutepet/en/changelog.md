@@ -3,6 +3,15 @@ title: What's New
 description: Every update is about keeping you better company.
 ---
 
+## v2.5.3 *December 2026*
+
+### Explore spending by category
+
+- Use the calendar to pick a week, month, six months, a year or a custom date range.
+- Switch between a donut chart and horizontal bars ranked by amount. Each category keeps its color across date ranges.
+- Tap a bar to see expenses by date and open the original diary entry.
+- Switch the trend chart between weeks, months and years without changing your date filter.
+
 ## v2.5.2 *December 2026*
 
 ### Record and spending totals by tag
