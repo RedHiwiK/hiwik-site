@@ -27,6 +27,12 @@ description: Every update is about keeping you better company.
 
 - Fixed a crash on launch that affected some devices after updating to 2.5.0. Please update as soon as possible without uninstalling the app.
 
+## v2.5.0 *December 2026*
+
+- Relive the year with your pets in Year in Review.
+- Unfold iPhone Duo for more room to write and read your diary.
+- Improved reminder notifications and fixed several bugs.
+
 ## v2.4.8 *October 2026*
 
 ### A Brand-New Growth Journal
@@ -106,6 +112,10 @@ description: Every update is about keeping you better company.
 - Single-pet households no longer see a redundant "All" option
 - Fixed date and entry-type filters sometimes missing older entries
 - Refreshed illustrations for highlight cards, the entry limit notice and the Pro page
+
+## v2.4.2 *September 2026*
+
+- Fixed several bugs and improved the overall experience.
 
 ## v2.4.1 *September 2026*
 

@@ -3,6 +3,21 @@ title: "What's New"
 description: "What's new in every Waystub release."
 ---
 
+## v1.2.0 *December 22, 2026*
+
+- Memories shows a different trip photo each day. Choose from four styles and filter by city, year, or trip.
+- Check your train or flight number and departure countdown on the Home Screen and Lock Screen. Next Trip can also show your seat on the Home Screen.
+- Footprints now shows monthly trip counts alongside the cities you visited and the distance you traveled.
+- Touch and hold the Ticket widget to choose a ticket and paper style.
+
+## v1.1.0 *December 17, 2026*
+
+- Go to Me → Year in review and pick a year to see your routes, the cities you visited, and your days and nights away.
+- Turn your travel photos and routes into a single shareable poster. Hide photos or the map and place names before sharing. Companions’ names stay off the poster.
+- From December 15 through the end of February, open Collection to create that year’s recap for free. Pro unlocks every year’s recap year-round. Basic yearly stats are always free.
+- All six import options now adapt to your screen, with two rows on wide displays.
+- Tap the note on the back of a ticket to flip it. Use the expand icon to read or edit the full note.
+
 ## v1.0.7 *December 14, 2026*
 
 - Tap a leg of a multi-leg journey to see its ticket. If you saved the original, tap the card below the ticket to open it.

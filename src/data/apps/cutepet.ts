@@ -28,8 +28,8 @@ const app: AppConfig = {
       icon: 'star',
       title: { zh: '高光印记', en: 'Highlights' },
       body: {
-        zh: '为重要里程碑创建高光时刻：陪伴 100 天、第一个生日，精美卡片一键生成专属纪念。',
-        en: 'Turn big moments into Highlights: first day home, 100 days together, birthdays, each with a hand-drawn keepsake card.',
+        zh: '把陪伴满 100 天、第一个生日做成纪念卡片，也可以在年度回忆里重温这一年的日记。',
+        en: 'Make a keepsake card for a birthday or 100 days together. Revisit your diary in Year in Review.',
       },
     },
     {

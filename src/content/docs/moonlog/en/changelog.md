@@ -15,6 +15,11 @@ description: "What's new in every MoonLog release."
 
 - Fixed some known issues.
 
+## v1.4.2 *October 9, 2026*
+
+- More accurate trade screenshot recognition: prices and fractional quantities for US stocks and crypto, plus trade time and direction
+- Bug fixes
+
 ## v1.4.1 *September 25, 2026*
 
 ### What's New
@@ -158,6 +163,14 @@ description: "What's new in every MoonLog release."
 
 - Price display adapted for low-price ETFs with more decimal places.
 - Fixed some known issues.
+
+## v1.0.3 *February 19, 2026*
+
+- Fixed several bugs and improved stability.
+
+## v1.0.2 *February 18, 2026*
+
+- Fixed several bugs and improved stability.
 
 ## v1.0.1 *February 14, 2026*
 

@@ -30,8 +30,8 @@ const app: AppConfig = {
       icon: 'wallet-cards',
       title: { zh: '资产账户', en: 'Assets and accounts' },
       body: {
-        zh: '银行卡、现金、信用卡等账户余额统一管理，按时间留下余额快照，用趋势图看净资产的变化。',
-        en: 'Keep bank, cash and credit accounts in one place, with balance snapshots over time and a trend chart of your net worth.',
+        zh: '输入账户名即可匹配银行或支付平台图标。统一管理银行卡、现金和信用卡余额，通过快照和趋势图查看净资产变化。',
+        en: 'Type an account name to match its bank or payment icon. Track balances and see how your net worth changes over time.',
       },
     },
     {

@@ -3,6 +3,14 @@ title: "What's New"
 description: "What's new in every Vitae release."
 ---
 
+## v2.0.4 *December 20, 2026*
+
+- Fixed a few bugs.
+
+## v2.0.3 *December 16, 2026*
+
+- Fixed a few bugs.
+
 ## v2.0.2 *December 4, 2026*
 
 ### What's New
@@ -175,6 +183,13 @@ description: "What's new in every Vitae release."
 - Fixed AI recognition filing income entries under an expense category.
 - Workout set cards now expand with an animation and the complete button has a brief tap guard; the default rest between sets is a uniform 2 minutes instead of varying by muscle group.
 - Fixed the tab bar sitting flush against the bottom edge of the screen.
+
+## v1.4.1 *July 30, 2026*
+
+- Accounts now support bank and payment brand icons, matched automatically as you type the account name
+- Covers major banks including ICBC, CCB, and CMB, plus Alipay, WeChat Pay, and UnionPay
+- Improved exercise display and timer syncing on the Lock Screen and Dynamic Island
+- Improved English translations and refined the category layout on the entry screen
 
 ## v1.4.0 *July 26, 2026*
 

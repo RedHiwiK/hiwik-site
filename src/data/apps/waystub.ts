@@ -3,6 +3,7 @@ import icon from '../../assets/icons/waystub.png';
 
 const app: AppConfig = {
   slug: 'waystub',
+  guideGroups: [{ key: 'trips', name: { zh: '旅程与回忆', en: 'Trips and memories' } }],
   name: { zh: '一票一程', en: 'Waystub' },
   headline: { zh: '一张旧票，找回那几天的照片', en: 'One old ticket brings back the photos from those days' },
   tagline: {
@@ -49,11 +50,19 @@ const app: AppConfig = {
       },
     },
     {
-      icon: 'calendar-days',
-      title: { zh: '年度报告与那年今日', en: 'Year report and On This Day' },
+      icon: 'layout-grid',
+      title: { zh: '旅程小组件', en: 'Travel widgets' },
       body: {
-        zh: '这一年去了哪里、和谁一起、每个月的精选照片；去年今天你在路上，桌面小组件和通知会提醒你。',
-        en: 'Where you went this year, who you went with, and a photo from each month. Widgets and notifications bring back where you were a year ago.',
+        zh: '在桌面或锁屏查看下一程的车次、航班和出发倒计时。旅行回忆每天换一张照片，可以按城市、年份或旅程筛选。',
+        en: 'Check your train or flight number and departure countdown on the Home Screen or Lock Screen. Memories rotates photos daily by city, year or trip.',
+      },
+    },
+    {
+      icon: 'calendar-days',
+      title: { zh: '年度报告', en: 'Year in review' },
+      body: {
+        zh: '在年度报告里回看路线、城市和每月出行次数，把照片与足迹做成长图。「那年今日」会提醒你去年这天去了哪里。',
+        en: 'Review routes, cities and monthly trip counts. Make a poster or revisit past trips with On This Day.',
       },
     },
     {

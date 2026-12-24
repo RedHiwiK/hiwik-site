@@ -20,8 +20,8 @@ const app: AppConfig = {
       icon: 'notebook-pen',
       title: { zh: '交易记录', en: 'Trade log' },
       body: {
-        zh: '快速记录每一笔买入卖出，支持买入计划与策略标注；交易截图可以直接识别录入。',
-        en: 'Log every buy and sell in seconds, with trade plans and strategy notes. Trade screenshots can be recognised and filled in for you.',
+        zh: '快速记录每一笔买入卖出，支持买入计划与策略标注；导入美股或加密货币交易截图，可识别价格、小数数量、成交时间和买卖方向。',
+        en: 'Log every buy and sell in seconds, with trade plans and strategy notes. Import US stock or crypto screenshots to capture prices, fractional quantities, trade times and buy or sell orders.',
       },
     },
     {
