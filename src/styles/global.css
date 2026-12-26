@@ -26,6 +26,7 @@
   --app-moonlog: oklch(70% 0.15 68);
   --app-waystub: oklch(45% 0.11 255);
   --app-mekku: oklch(34% 0.004 270);
+  --app-yikeo: oklch(52% 0.115 61);
 
   --accent: var(--brand);
   --soft-pct: 9%;
@@ -70,6 +71,7 @@
     --app-moonlog: oklch(80% 0.14 72);
     --app-waystub: oklch(76% 0.09 252);
     --app-mekku: oklch(84% 0.004 270);
+    --app-yikeo: oklch(80% 0.14 76);
     --soft-pct: 14%;
     --on-accent: oklch(16% 0.01 270);
     --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.4);
@@ -97,6 +99,7 @@
   --app-moonlog: oklch(80% 0.14 72);
   --app-waystub: oklch(76% 0.09 252);
   --app-mekku: oklch(84% 0.004 270);
+  --app-yikeo: oklch(80% 0.14 76);
   --soft-pct: 14%;
   --on-accent: oklch(16% 0.01 270);
   --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.4);
@@ -113,6 +116,7 @@
 [data-app='moonlog'] { --accent: var(--app-moonlog); }
 [data-app='waystub'] { --accent: var(--app-waystub); }
 [data-app='mekku'] { --accent: var(--app-mekku); }
+[data-app='yikeo'] { --accent: var(--app-yikeo); }
 
 /* 派生色要在 data-app 元素上重新计算，否则继承的是 :root 上按品牌色算好的值 */
 [data-app] {
@@ -401,6 +405,22 @@ p {
 
 .prose .shots img {
   width: 100%;
+}
+
+@media (max-width: 600px) {
+  [data-app='yikeo'] .prose .shots {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78%, 270px);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  [data-app='yikeo'] .prose .shots img {
+    scroll-snap-align: start;
+  }
 }
 
 .prose figure {
