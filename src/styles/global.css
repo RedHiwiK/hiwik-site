@@ -25,6 +25,7 @@
   --app-cutepet: oklch(66% 0.14 12);
   --app-moonlog: oklch(70% 0.15 68);
   --app-waystub: oklch(45% 0.11 255);
+  --app-mekku: oklch(34% 0.004 270);
 
   --accent: var(--brand);
   --soft-pct: 9%;
@@ -68,6 +69,7 @@
     --app-cutepet: oklch(76% 0.12 12);
     --app-moonlog: oklch(80% 0.14 72);
     --app-waystub: oklch(76% 0.09 252);
+    --app-mekku: oklch(84% 0.004 270);
     --soft-pct: 14%;
     --on-accent: oklch(16% 0.01 270);
     --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.4);
@@ -94,6 +96,7 @@
   --app-cutepet: oklch(76% 0.12 12);
   --app-moonlog: oklch(80% 0.14 72);
   --app-waystub: oklch(76% 0.09 252);
+  --app-mekku: oklch(84% 0.004 270);
   --soft-pct: 14%;
   --on-accent: oklch(16% 0.01 270);
   --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.4);
@@ -109,6 +112,7 @@
 [data-app='cutepet'] { --accent: var(--app-cutepet); }
 [data-app='moonlog'] { --accent: var(--app-moonlog); }
 [data-app='waystub'] { --accent: var(--app-waystub); }
+[data-app='mekku'] { --accent: var(--app-mekku); }
 
 /* 派生色要在 data-app 元素上重新计算，否则继承的是 :root 上按品牌色算好的值 */
 [data-app] {

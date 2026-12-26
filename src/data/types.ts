@@ -1,7 +1,7 @@
 import type { ImageMetadata } from 'astro';
 import type { L } from '../i18n';
 
-export type AppSlug = 'vitae' | 'cutepet' | 'moonlog' | 'waystub';
+export type AppSlug = 'vitae' | 'cutepet' | 'moonlog' | 'waystub' | 'mekku';
 
 export interface AppConfig {
   slug: AppSlug;
