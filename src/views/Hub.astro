@@ -300,24 +300,6 @@ import Beian from '../components/Beian.astro';
     overflow: hidden;
   }
 
-  @media (min-width: 761px) {
-    .card:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: 40% minmax(0, 1fr);
-    }
-
-    .card:last-child:nth-child(odd) .stage {
-      grid-row: span 2;
-      aspect-ratio: auto;
-      min-height: 16rem;
-    }
-
-    .card:last-child:nth-child(odd) .body {
-      align-self: end;
-    }
-  }
-
   .stage::after {
     content: '';
     position: absolute;

@@ -21,6 +21,7 @@ KunKunRed 所有 App 的官方站点合集：总览页 + 每个 App 一套独立
 - 隐私政策 / 用户协议属于法律文本：迁移时只改格式，不改实质内容；新写或改动的条款要让用户审核。
 
 ## 设计
+- 总览页所有 App 使用同款等宽卡片。双列布局下，奇数张卡片的最后一张放在左列，右列留空。
 - 颜色只用 `src/styles/global.css` 里的 token；App 主题色是 `--app-<slug>`，页面里统一用 `--accent`（由 `<html data-app>` 决定）。
 - UI 中不用 emoji。
 - 尊重"减弱动态效果"。深浅色默认跟随系统，页头按钮可手动切换（`<html data-theme>`，选择存在 localStorage 的 `theme`）；深色 token 在 global.css 里媒体查询和 `[data-theme=dark]` 各一份，改时两处同步。
