@@ -4,9 +4,9 @@ import icon from '../../assets/icons/mekku.png';
 const app: AppConfig = {
   slug: 'mekku',
   name: { zh: 'Mekku', en: 'Mekku' },
-  headline: { zh: '把今天撕下来，贴进生活里', en: 'Peel a sticker from a photo' },
+  headline: { zh: '想贴什么，就拍什么', en: 'Peel a sticker from a photo' },
   tagline: {
-    zh: '把照片做成贴纸，手账自动排版。',
+    zh: '把照片变成贴纸，随手贴成一本手账。',
     en: 'A photo sticker journal that arranges the page as you go.',
   },
   summary: {
