@@ -20,8 +20,8 @@ const app: AppConfig = {
       icon: 'images',
       title: { zh: '全能日记', en: 'Diary in every format' },
       body: {
-        zh: '文字、照片、视频、Live Photo 多维度记录。内置日常、饮食、体重、疫苗驱虫、就医、玩耍、洗护等类型，也可以创建自定义类型。',
-        en: 'Capture moments with text, photos, videos and Live Photos. Built-in types like Daily, Diet, Weight, Vaccines & Deworming, Vet Visits, Play and Grooming, or create your own.',
+        zh: '用文字、照片、视频和 Live Photo 记录日常。还能把照片里的主角做成白边贴纸，轻点贴纸就能看原图。内置日常、饮食、体重、疫苗驱虫、就医、玩耍、洗护等类型，也可以创建自定义类型。',
+        en: 'Turn a photo into a sticker and tap it to see the original. Add notes, photos, videos or Live Photos. Choose from Daily, Diet, Weight, Vaccines & Deworming, Vet Visits, Play and Grooming, or create your own entry type.',
       },
     },
     {
@@ -107,6 +107,7 @@ const app: AppConfig = {
       },
     },
   ],
+  guideGroups: [{ key: 'diary', name: { zh: '写日记', en: 'Diary entries' } }],
   contactEmail: 'hongsikunjob@gmail.com',
 };
 

@@ -3,6 +3,16 @@ title: What's New
 description: Every update is about keeping you better company.
 ---
 
+## v2.5.4 *December 2026*
+
+### Turn pet photos into diary stickers
+
+- Take a picture or choose one from your library as you write. Tap Stickers to turn your pet into a sticker with a white border.
+- If Tailbook finds several subjects in a group photo, keep them together or pick just one.
+- Tap a sticker in the entry to see the original photo. Edit the entry to switch back to the photo anytime.
+
+[Learn how to make photo stickers](/en/cutepet/guide/photo-stickers/)
+
 ## v2.5.3 *December 2026*
 
 ### Explore spending by category
