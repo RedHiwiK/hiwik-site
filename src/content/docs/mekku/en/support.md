@@ -25,9 +25,11 @@ To use a sticker again, open it from the sticker wall and tap the star. The next
 
 ## How do I remove a sticker? What if I change phones?
 
-While editing a page, press and hold the sticker, tap the trash icon and confirm. Its story and tag associations go with it. Favorites and copies on other pages are kept.
+To remove one copy, press and hold it while editing a journal page or browsing the sticker wall. Tap the trash icon and confirm. This removes that copy’s story and tags while keeping favorites and other copies. **Deleting an item from the sticker library removes its copies across all dates and related favorites.** Check the affected entries before confirming.
 
-This version does not sync your journal through iCloud. **Please avoid deleting and reinstalling the app to troubleshoot.** Deleting it removes local entries. Before switching devices, keep a separate copy of important material and check that your device backup is usable. See the [Privacy Policy](/en/mekku/privacy/).
+Before switching devices, open Settings → iCloud Sync on the old device. In versions that support sync, “Sync this device” is on by default. Wait for “Synced”, then sign in to the same iCloud account on the new device and enable sync there. Check that your entries have arrived before retiring the old device. Deletions sync too, so avoid deleting individual entries on the old device.
+
+**Please avoid deleting and reinstalling the app to troubleshoot.** Deleting the app removes local entries. Some early betas lack sync. If the sync option is missing or sync is incomplete, keep the app on your old device, save important material separately and check your backups. See the [Privacy Policy](/en/mekku/privacy/).
 
 ## Contact the developer
 

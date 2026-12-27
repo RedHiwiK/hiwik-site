@@ -1,7 +1,7 @@
 ---
 title: Terms of Use
 description: Your rights and responsibilities when making stickers, keeping a journal and testing Mekku.
-updated: December 26, 2026
+updated: December 27, 2026
 ---
 
 These terms apply to your use of Mekku, a photo sticker journal by independent developer KunKunRed. You can turn photos into stickers, write daily entries and revisit them through the sticker wall and tags. Please read these terms and the [Privacy Policy](/en/mekku/privacy/) before using Mekku. Minors should read them and use the app with a parent or guardian.
@@ -10,7 +10,9 @@ These terms apply to your use of Mekku, a photo sticker journal by independent d
 
 The [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to copies obtained through the App Store. Beta testers must also follow the applicable [TestFlight terms](https://www.apple.com/legal/internet-services/itunes/testflight/us/terms.html). These terms supplement the applicable license with guidance on journal content and artwork.
 
-The developer and other rights holders retain their rights in Mekku’s software, icon, sleepy cat illustrations and built-in stickers. You may decorate your journal with the built-in stickers and show the pages you make. Please obtain permission before selling or redistributing the artwork separately, bundling it into sticker packs or using it to identify another product. Third-party materials such as fonts have their own licenses. You can read the font licenses under Settings → About Mekku.
+The developer and other rights holders retain their rights in Mekku’s software, icon, sleepy cat illustrations, paper sounds and built-in stickers. You may decorate your journal with the built-in stickers and show the pages you make. Please obtain permission before selling or redistributing the developer’s original artwork or sounds separately, bundling them into packs or using them to identify another product.
+
+Mekku includes [LXGW WenKai](/mekku/licenses/LXGWWenKai-OFL.txt) and [Source Han Serif](/mekku/licenses/SourceHanSerif-OFL.txt) under the SIL Open Font License 1.1. Each font name links to its copyright notice and full license. The photographs in the introduction come from Unsplash and are covered by the [Unsplash License](https://unsplash.com/license). The respective licenses govern your use of these third-party materials.
 
 ## Your photos and writing
 
@@ -18,9 +20,11 @@ You keep your rights in the photos, writing and layouts you create. Keeping a jo
 
 ## Deletion, backups and changing devices
 
-**This version stores your journal locally and does not sync it through iCloud. Deleting the app, erasing your device or switching devices could result in lost entries.** Keep separate copies of important material and check that your device backup is usable. The developer does not have a copy of your journal to restore.
+Mekku stores your journal on your device. Versions that support iCloud sync turn it on by default. You can turn it off in Settings → iCloud Sync. Existing entries stay on your device and in iCloud. Some early beta versions only store entries locally.
 
-Check the date and contents before clearing a day or deleting a sticker. Deleting a sticker also removes that copy’s story and tag associations. Removing a favorite leaves copies already placed on journal pages intact.
+**When sync is on, edits and deletions also sync to other devices using the same account.** Removing a sticker from a journal page or the sticker wall removes only that copy and its story and tags. Deleting an item from the sticker library removes every placement of it across all dates, along with associated stories, tags and favorites. Removing a favorite leaves copies on journal pages intact.
+
+Keep separate copies of important material and check your backups before deleting the app, erasing your device or switching devices. Unsynced entries may exist only on your current device. The developer has no copy of your journal to restore.
 
 ## Beta versions and changes
 

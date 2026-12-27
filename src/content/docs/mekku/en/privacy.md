@@ -1,26 +1,44 @@
 ---
 title: Privacy Policy
 description: How Mekku turns photos into stickers, where it keeps your journal and what the developer can see when you send feedback.
-updated: December 26, 2026
+updated: December 27, 2026
 ---
 
-Mekku is a photo sticker journal by independent developer KunKunRed. You can use it without an account. **Mekku makes stickers and arranges journal pages on your device. It does not upload your photos or journal to the developer.** The sections below explain what happens if you join a TestFlight beta or contact the developer.
+Mekku is a photo sticker journal by independent developer KunKunRed. You can use it without a Mekku account. **Mekku creates stickers and arranges pages on your device. The developer’s analytics service does not receive photos, journal text, sticker stories or the contents of tags.** You can manage iCloud sync and usage analytics separately in Settings.
 
 ## Camera and photo access
 
 - When you choose to take a photo, Mekku asks for camera access to make a sticker. You can turn this off in Settings → Privacy & Security → Camera. You can still pick photos, use built-in stickers and write entries.
 - The system photo picker gives Mekku access only to the photos you select. It does not need access to your entire library. If an original is in iCloud Photos, the system may need to download it first.
-- Mekku processes the image on your device, either cutting out the subject or keeping the whole photo as a print. It saves the result when you place it on a page. Your original in Photos stays unchanged.
+- Mekku processes the image on your device, either cutting out the subject or keeping the whole photo as a print. It saves the result when you import it or place it on a page. Your original in Photos stays unchanged. Saving an image to Photos may require permission to add photos. Recipients and services you choose handle the files you export or share.
 
 ## Storage and deletion
 
 To let you revisit and edit your journal, Mekku stores dates, text, sticker images, layouts, stories, tags and favorites on your device. It also remembers your paper, font, language, sound preferences and recently used stickers.
 
-**This version does not sync your journal through iCloud.** Depending on your settings, an Apple device backup may include app data. You can [manage iCloud backups](https://support.apple.com/en-us/108922) in Settings. The developer cannot access your backups or restore journal entries from a server.
-
 - You can edit text, stories and tags. Deleting a sticker removes the story and tag associations for that copy. While editing, choose “Clear this day” and confirm to remove the day's entries.
-- A favorite and each copy on a page are stored independently. To remove them all, remove the favorite and delete each placed copy. This leaves the original in Photos untouched.
-- Local records stay on your device until you remove them or delete the app. **Deleting the app removes local entries and preferences.** Save important material elsewhere first. Backups and feedback you have already sent are managed separately.
+- Removing a favorite leaves copies on journal pages intact. Deleting an item from the sticker library removes all placements that use it, along with their stories, tags and favorites. Journal text and your original in Photos stay intact. Check the affected dates before confirming.
+- **Deleting the app removes local entries and preferences.** Save important material elsewhere first. Device backups, records synced to iCloud, exported files and feedback already sent are managed separately.
+
+## iCloud sync and backups
+
+In versions that support sync, Settings → iCloud Sync → Sync this device is on by default. After you finish or skip the introduction, or upgrade a device with existing entries, Mekku attempts to merge journal pages, photo stickers, prints, stories, tags and favorites through the current iCloud account. Records are stored in that account’s private CloudKit database and count toward your iCloud storage. The developer cannot view these records in the developer console.
+
+**When sync is on, edits and deletions also sync to other devices using the same account.** Turning sync off keeps existing copies on your device and in iCloud. After an account change or removal of cloud data, sync pauses for your confirmation. You can manage cloud data in system iCloud settings. Check the account and local entries before resuming sync.
+
+You can keep a local journal while offline, signed out of iCloud or using an earlier beta without sync. Unsynced records may exist only on that device. Apple manages [device backups](https://support.apple.com/en-us/108922) separately. The developer cannot restore them for you.
+
+## Usage analytics
+
+Settings → About Mekku → Anonymous usage data is on by default. To understand which features people use and diagnose failed actions, Mekku sends the following information to HiwiKInsight, an analytics service operated by the developer.
+
+- A random identifier for this installation, session identifiers, timestamps and the original download time when available.
+- App and OS versions, device model, language and region settings, App Store region, appearance and text size.
+- Time spent on screens, features used, results and error categories. These may include whether placing a sticker succeeded, the selected layout and a range for the number of stickers.
+
+The random identifier groups activity from one installation. It does not come from an advertising identifier or hardware serial number and is not linked to an Apple Account or contact email. The developer uses this information only for product analytics and does not sell it, use it for advertising or track you across apps. Raw events are purged after 365 days. Installation and daily activity records are kept indefinitely to measure long-term trends.
+
+Turning this setting off stops reporting and clears unsent events on the device. Data already sent remains subject to the retention periods above. This does not affect your journal or iCloud sync. To ask about data or request deletion, contact the developer below. Because analytics records contain no names or email addresses, an email address alone may not identify the relevant records.
 
 ## Beta testing and feedback
 
