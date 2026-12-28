@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 description: How Mekku turns photos into stickers, where it keeps your journal and what the developer can see when you send feedback.
-updated: December 27, 2026
+updated: December 28, 2026
 ---
 
 Mekku is a photo sticker journal by independent developer KunKunRed. You can use it without a Mekku account. **Mekku creates stickers and arranges pages on your device. The developer’s analytics service does not receive photos, journal text, sticker stories or the contents of tags.** You can manage iCloud sync and usage analytics separately in Settings.
@@ -11,6 +11,14 @@ Mekku is a photo sticker journal by independent developer KunKunRed. You can use
 - When you choose to take a photo, Mekku asks for camera access to make a sticker. You can turn this off in Settings → Privacy & Security → Camera. You can still pick photos, use built-in stickers and write entries.
 - The system photo picker gives Mekku access only to the photos you select. It does not need access to your entire library. If an original is in iCloud Photos, the system may need to download it first.
 - Mekku processes the image on your device, either cutting out the subject or keeping the whole photo as a print. It saves the result when you import it or place it on a page. Your original in Photos stays unchanged. Saving an image to Photos may require permission to add photos. Recipients and services you choose handle the files you export or share.
+
+When you take a photo from the Lock Screen, the system provides an isolated space for the photo and its capture time. After you unlock your device, Mekku retrieves the photo so you can decide whether to add it to the page for that day. The Lock Screen camera cannot browse your journal.
+
+## Weather postmarks and location
+
+When you edit today’s page with weather suggestions enabled, Mekku may ask for location access while you use the app. It requests a one-time approximate location and uses Apple WeatherKit to look up local conditions and suggest a postmark. Mekku does not save coordinates or send them to the developer’s analytics service. The chosen postmark is saved with the page and syncs with it if iCloud sync is on.
+
+You can turn suggestions off in Settings → Preferences or revoke access in your device’s Location Services settings. You can still choose a postmark by hand if you decline, are offline or the weather request fails.
 
 ## Storage and deletion
 
@@ -39,6 +47,14 @@ Settings → About Mekku → Anonymous usage data is on by default. To understan
 The random identifier groups activity from one installation. It does not come from an advertising identifier or hardware serial number and is not linked to an Apple Account or contact email. The developer uses this information only for product analytics and does not sell it, use it for advertising or track you across apps. Raw events are purged after 365 days. Installation and daily activity records are kept indefinitely to measure long-term trends.
 
 Turning this setting off stops reporting and clears unsent events on the device. Data already sent remains subject to the retention periods above. This does not affect your journal or iCloud sync. To ask about data or request deletion, contact the developer below. Because analytics records contain no names or email addresses, an email address alone may not identify the relevant records.
+
+## Purchases and restoration
+
+Apple processes payments. Mekku uses StoreKit to verify purchases, renewals, expiration and refunds to provide or restore Plus access. The developer does not receive your card number, Apple Account password or billing details.
+
+Apple sends transaction notifications to the developer’s service. They may include the product, amount, currency, storefront, transaction identifiers, dates and renewal or refund status. Mekku generates a separate random identifier for each purchase attempt. When usage analytics is on, the service can match the transaction to the feature that opened the purchase page and the result on that installation. This helps the developer understand which features lead to purchases. The developer does not use these records to identify you personally or track you across apps.
+
+Purchase attempts and Apple transaction records are kept indefinitely for reconciliation and trend analysis. Turning off Anonymous usage data stops the app from reporting new purchase entry points and interactions. Apple still sends transaction notifications, and you can still buy or restore Plus. The data controls and deletion request process on this page also apply to existing records.
 
 ## Beta testing and feedback
 

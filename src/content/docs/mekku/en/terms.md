@@ -1,7 +1,7 @@
 ---
 title: Terms of Use
 description: Your rights and responsibilities when making stickers, keeping a journal and testing Mekku.
-updated: December 27, 2026
+updated: December 28, 2026
 ---
 
 These terms apply to your use of Mekku, a photo sticker journal by independent developer KunKunRed. You can turn photos into stickers, write daily entries and revisit them through the sticker wall and tags. Please read these terms and the [Privacy Policy](/en/mekku/privacy/) before using Mekku. Minors should read them and use the app with a parent or guardian.
@@ -13,6 +13,18 @@ The [Apple Standard End User License Agreement](https://www.apple.com/legal/inte
 The developer and other rights holders retain their rights in Mekku’s software, icon, sleepy cat illustrations, paper sounds and built-in stickers. You may decorate your journal with the built-in stickers and show the pages you make. Please obtain permission before selling or redistributing the developer’s original artwork or sounds separately, bundling them into packs or using them to identify another product.
 
 Mekku includes [LXGW WenKai](/mekku/licenses/LXGWWenKai-OFL.txt) and [Source Han Serif](/mekku/licenses/SourceHanSerif-OFL.txt) under the SIL Open Font License 1.1. Each font name links to its copyright notice and full license. The photographs in the introduction come from Unsplash and are covered by the [Unsplash License](https://unsplash.com/license). The respective licenses govern your use of these third-party materials.
+
+## Free features and Mekku Plus
+
+You can write entries, arrange pages automatically, add sticker stories and tags, and share postcards for free. From first use, you can create unlimited photo stickers for three days and three new photo stickers per day from day four. Freeform layout, favorites and sticker reuse are available for seven days. These previews require no subscription and end without a charge. Days follow the local calendar on your device.
+
+Plus includes unlimited photo stickers, freeform layout, favorites and reuse, batch imports, custom Home Screen widgets, books, PDF export and printing. Monthly, yearly and lifetime plans unlock the same features. Check the local price and billing period on Apple’s confirmation screen before purchasing.
+
+- **Subscriptions.** Apple charges your Apple Account when you confirm. Subscriptions renew monthly or yearly. To avoid renewal, go to Settings → your name → Subscriptions, choose Mekku and cancel at least 24 hours before the current period ends. Deleting the app does not cancel a subscription. Access normally continues until the paid period ends. Your existing entries remain readable afterwards.
+- **Lifetime access.** This is a one-time purchase with no renewal. If you currently subscribe, cancel automatic renewal and wait for the subscription to expire before buying lifetime access.
+- **Restoring purchases and refunds.** After reinstalling or changing devices, sign in to the App Store with the Apple Account used for the purchase. In Settings → Mekku Plus, tap Restore Purchases. This restores eligible active subscriptions or lifetime access. Your journal is restored separately through sync or a backup. You can request a refund from [Apple](https://reportaproblem.apple.com/). A refund or revocation may end the corresponding access.
+
+Weather postmark suggestions require internet access and use approximate location with your permission. They are for decorating your journal. You can choose a different postmark or turn suggestions off.
 
 ## Your photos and writing
 
