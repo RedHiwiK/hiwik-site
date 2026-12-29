@@ -1,10 +1,10 @@
 ---
 title: Privacy Policy
 description: Where your stars go, how iCloud sync works, and how to turn off usage analytics.
-updated: December 26, 2026
+updated: December 29, 2026
 ---
 
-Yikeo is made by independent developer KunKunRed. You can use it without a Yikeo account. **Your notes, photos, drawings, recordings and searches are never sent to the developer for analytics.** Your collection is saved on this device. iCloud Sync and usage analytics are on by default. You can turn either one off in Settings.
+Yikeo is made by independent developer KunKunRed. You can use it without a Yikeo account. **Your notes, photos, drawings, recordings and searches are never sent to the developer for analytics.** Your collection is saved on this device. iCloud sync is on by default. The Privacy Policy checkbox is selected when you first open the guide. Anonymous usage analytics start only after you tap “Agree & continue” and finish the guide. If you clear the checkbox, swipe past the first page, or skip the guide, analytics stay off. You can change either preference independently in Settings at any time.
 
 ## What happens to a note
 
@@ -30,7 +30,7 @@ A `.yikeo` export contains notes and attachments **without separate file encrypt
 
 ## Anonymous usage data
 
-Yikeo uses HiwiKInsight, operated by the developer, to see where people get stuck and improve the experience. Analytics are on by default. A random identifier distinguishes each installation, with sessions tracked separately. These records can include the following information.
+When analytics are enabled, Yikeo uses HiwiKInsight, operated by the developer, to understand where people get stuck and improve the experience. A random identifier distinguishes each installation, with sessions tracked separately. These records can include the following information.
 
 - App and operating system versions, device model, language and regional settings, storefront, appearance and text size category.
 - Launch source, time, screens viewed, time on screen and actions such as finishing the introduction, starting a fold, saving, drawing and opening a star. A draw distinguishes tapping from shaking.
