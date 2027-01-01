@@ -3,6 +3,12 @@ title: What's New
 description: Every update is about keeping you better company.
 ---
 
+## v2.5.5 *January 2027*
+
+### A closer look at Tailbook on the App Store
+
+- We updated our App Store listing. Browse the screenshots to see how to turn photos into diary stickers, set vaccine reminders, and check weight charts and monthly expenses.
+
 ## v2.5.4 *December 2026*
 
 ### Turn pet photos into diary stickers
