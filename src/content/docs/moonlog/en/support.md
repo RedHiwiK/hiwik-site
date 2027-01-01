@@ -4,9 +4,9 @@ title: Support
 
 ## FAQ
 
-### Is my data safe?
+### What gets sent when I scan a trade or use AI reviews?
 
-Yes. Your trade records and reviews are stored on your own device and in your iCloud account. They are never uploaded to our servers, and we cannot access them. Even if MoonLog stopped operating, your data would not be affected.
+Your journal is stored on your device and can sync through iCloud. Scanning sends the selected image to the recognition service. AI reviews send the data needed for analysis to the AI service. You can crop out account details before scanning or enter a trade manually.
 
 ### How do I sync data across devices?
 

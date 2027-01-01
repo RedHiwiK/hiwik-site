@@ -3,6 +3,14 @@ title: "What's New"
 description: "What's new in every MoonLog release."
 ---
 
+## v1.4.5 *January 1, 2027*
+
+### Improvements & Fixes
+
+- Scan a screenshot directly from Log a Trade. If it shows several fills, pick the one you want to review.
+- When a detail is missing, MoonLog keeps the fields it recognized so you only need to fill in the gaps.
+- Improved handling of partial fills and cancellations helps keep unfilled orders and market quotes out of your journal.
+
 ## v1.4.4 *November 7, 2026*
 
 ### Improvements & Fixes

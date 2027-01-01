@@ -20,8 +20,8 @@ const app: AppConfig = {
       icon: 'notebook-pen',
       title: { zh: '交易记录', en: 'Trade log' },
       body: {
-        zh: '快速记录每一笔买入卖出，支持买入计划与策略标注；导入美股或加密货币交易截图，可识别价格、小数数量、成交时间和买卖方向。',
-        en: 'Log every buy and sell in seconds, with trade plans and strategy notes. Import US stock or crypto screenshots to capture prices, fractional quantities, trade times and buy or sell orders.',
+        zh: '开仓前先定好策略和止损，加仓时沿用原计划。1.4.5 起，可以从一张截图中选一笔成交，核对价格、数量和时间。',
+        en: 'Set a strategy and stop loss before opening a position. Keep the same plan when adding to it. In 1.4.5 and later, pick a fill from a screenshot and check its price, quantity and time.',
       },
     },
     {
@@ -52,10 +52,10 @@ const app: AppConfig = {
   promises: [
     {
       icon: 'cloud',
-      title: { zh: '数据在你自己的 iCloud', en: 'Data lives in your iCloud' },
+      title: { zh: '本机存储与 iCloud 同步', en: 'Local storage and iCloud sync' },
       body: {
-        zh: '交易记录、持仓和复盘只存在你的设备和个人 iCloud 里，我们看不到。',
-        en: 'Trades, holdings and reviews stay on your device and in your own iCloud. We cannot see them.',
+        zh: '记录保存在设备上，可通过 iCloud 同步。使用截图识别或 AI 复盘时，所选图片或分析所需的数据会发送到相应服务。',
+        en: 'Your journal is stored on your device and can sync through iCloud. Scanning sends the selected image to the recognition service. AI reviews send the data needed for analysis.',
       },
     },
     {
