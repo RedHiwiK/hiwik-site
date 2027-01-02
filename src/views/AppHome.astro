@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import AppLayout from '../layouts/AppLayout.astro';
 import Icon from '../components/Icon.astro';
+import AppStoreQr from '../components/AppStoreQr.astro';
 import { t, pick, href, type Lang } from '../i18n';
 import type { AppConfig } from '../data/types';
 import { apps, appStoreUrl } from '../data/apps';
@@ -47,10 +48,13 @@ while (rest > 0) {
           app.comingSoon ? (
             <span class="btn btn-primary" aria-disabled="true">{s.comingSoon}</span>
           ) : (
-            <a class="btn btn-primary" href={appStoreUrl(app)} target="_blank" rel="noopener">
-              {s.download}
-              <Icon name="arrow-up-right" class="btn-icon" />
-            </a>
+            <>
+              <a class="btn btn-primary" href={appStoreUrl(app)} target="_blank" rel="noopener">
+                {s.download}
+                <Icon name="arrow-up-right" class="btn-icon" />
+              </a>
+              <AppStoreQr app={app} lang={lang} variant="hero" />
+            </>
           )
         }
         {secondary && <a class="btn btn-ghost" href={secondary.url}>{secondary.label}</a>}
@@ -162,7 +166,7 @@ while (rest > 0) {
   /* ---------- Hero ---------- */
   .hero {
     position: relative;
-    overflow: clip;
+    z-index: 2;
     padding-block: clamp(3.5rem, 9vw, 6.5rem) clamp(3rem, 7vw, 5rem);
     text-align: center;
   }
@@ -170,6 +174,7 @@ while (rest > 0) {
   .hero-bg {
     position: absolute;
     inset: 0;
+    overflow: clip;
     background:
       radial-gradient(55% 60% at 50% 0%, color-mix(in oklch, var(--accent) 16%, transparent), transparent 72%),
       radial-gradient(30% 40% at 12% 35%, color-mix(in oklch, var(--accent) 7%, transparent), transparent 70%),

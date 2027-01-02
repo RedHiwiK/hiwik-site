@@ -15,7 +15,6 @@ const app: AppConfig = {
   },
   icon,
   appStoreId: '6852303343',
-  comingSoon: true,
   features: [
     {
       icon: 'sticker',

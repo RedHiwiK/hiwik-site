@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
+import AppStoreQr from '../components/AppStoreQr.astro';
 import avatar from '../assets/brand/avatar.png';
 import wordmark from '../assets/brand/wordmark.svg';
 import wordmarkWhite from '../assets/brand/wordmark-white.svg';
@@ -61,7 +62,7 @@ import Beian from '../components/Beian.astro';
             <div class="stage">
               <Image src={app.icon} alt="" width={256} height={256} class="stage-glow" loading="eager" aria-hidden="true" />
               <Image src={app.icon} alt="" width={256} height={256} class="stage-icon" loading="eager" />
-              {app.comingSoon && <span class="badge">{s.comingSoon}</span>}
+              {app.comingSoon ? <span class="badge">{s.comingSoon}</span> : <AppStoreQr app={app} lang={lang} variant="card" />}
             </div>
             <div class="body">
               <h2>

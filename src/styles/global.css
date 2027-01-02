@@ -18,6 +18,11 @@
   --night-ink: oklch(96% 0.004 270);
   --night-soft: oklch(78% 0.01 270);
 
+  /* 二维码始终保持白底深色码点，确保深浅色模式下手机相机均可快速识别 */
+  --qr-bg: #ffffff;
+  --qr-fg: oklch(18% 0.01 270);
+  --backdrop: oklch(15% 0.01 270 / 0.42);
+
   --brand: oklch(56% 0.19 30);
 
   /* 各 App 的主题色，与 App 内 AccentColor 对齐 */
@@ -65,6 +70,7 @@
     --header-bg: oklch(16.5% 0.006 270 / 0.75);
     --dot: oklch(95% 0.004 270 / 0.1);
     --night: oklch(23% 0.012 270);
+    --backdrop: oklch(8% 0.01 270 / 0.68);
     --brand: oklch(68% 0.17 32);
     --app-vitae: oklch(70% 0.15 256);
     --app-cutepet: oklch(76% 0.12 12);
@@ -93,6 +99,7 @@
   --header-bg: oklch(16.5% 0.006 270 / 0.75);
   --dot: oklch(95% 0.004 270 / 0.1);
   --night: oklch(23% 0.012 270);
+  --backdrop: oklch(8% 0.01 270 / 0.68);
   --brand: oklch(68% 0.17 32);
   --app-vitae: oklch(70% 0.15 256);
   --app-cutepet: oklch(76% 0.12 12);

@@ -1,0 +1,374 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { t, pick, type Lang } from '../i18n';
+import type { AppConfig } from '../data/types';
+import { appStoreUrl } from '../data/apps';
+import { qrSvg } from '../lib/qrcode';
+
+interface Props {
+  app: AppConfig;
+  lang: Lang;
+  /** hero: App 首页主操作区按钮（桌面悬停预览 + 点击弹层）；card: 总览页卡片右上角快捷按钮 */
+  variant: 'hero' | 'card';
+}
+
+const { app, lang, variant } = Astro.props;
+const s = t(lang);
+const name = pick(app.name, lang);
+const url = appStoreUrl(app);
+const svg = qrSvg(url);
+const dialogId = `qr-dialog-${variant}-${app.slug}`;
+---
+
+{
+  variant === 'hero' ? (
+    <div class="qr-hero">
+      <button type="button" class="btn btn-ghost qr-trigger" data-qr-open={dialogId} aria-haspopup="dialog" aria-controls={dialogId}>
+        <Icon name="qr-code" class="btn-icon" />
+        <span>{s.scanDownload}</span>
+      </button>
+      <div class="qr-popover" aria-hidden="true">
+        <div class="qr-frame qr-frame-sm" set:html={svg} />
+        <p class="qr-popover-hint">{s.scanShortHint}</p>
+      </div>
+    </div>
+  ) : (
+    <button
+      type="button"
+      class="qr-fab"
+      data-qr-open={dialogId}
+      aria-haspopup="dialog"
+      aria-controls={dialogId}
+      aria-label={`${s.scanDownload} · ${name}`}
+      title={s.scanDownload}
+    >
+      <Icon name="qr-code" class="qr-fab-icon" />
+    </button>
+  )
+}
+
+<dialog class="qr-dialog" id={dialogId} data-app={app.slug} aria-labelledby={`${dialogId}-title`}>
+  <div class="qr-sheet">
+    <button type="button" class="qr-close" data-qr-close aria-label={s.close} title={s.close}>
+      <Icon name="x" class="qr-close-icon" />
+    </button>
+    <div class="qr-head">
+      <Image src={app.icon} alt="" width={112} height={112} class="qr-app-icon" />
+      <div class="qr-app-meta">
+        <h2 id={`${dialogId}-title`}>{name}</h2>
+        <p>{pick(app.tagline, lang)}</p>
+      </div>
+    </div>
+    <div class="qr-stage">
+      <div class="qr-frame qr-frame-lg" set:html={svg} />
+      <p class="qr-hint">{s.scanHint}</p>
+    </div>
+    <a class="btn btn-primary qr-store-link" href={url} target="_blank" rel="noopener">
+      {s.download}
+      <Icon name="arrow-up-right" class="btn-icon" />
+    </a>
+  </div>
+</dialog>
+
+<script>
+  // 统一绑定所有扫码按钮与原生 dialog 的开关行为
+  document.querySelectorAll<HTMLButtonElement>('[data-qr-open]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const id = btn.dataset.qrOpen;
+      if (!id) return;
+      const dialog = document.getElementById(id);
+      if (dialog instanceof HTMLDialogElement && !dialog.open) {
+        dialog.showModal();
+      }
+    });
+  });
+
+  document.querySelectorAll<HTMLDialogElement>('dialog.qr-dialog').forEach((dialog) => {
+    dialog.querySelector<HTMLButtonElement>('[data-qr-close]')?.addEventListener('click', () => {
+      dialog.close();
+    });
+    // 点击对话框外部遮罩区域即可关闭
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+  });
+</script>
+
+<style>
+  /* ---------- Hero 触发按钮与桌面悬停气泡 ---------- */
+  .qr-hero {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .qr-trigger {
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .qr-popover {
+    display: none;
+  }
+
+  /* 仅在带鼠标悬停的宽屏设备上启用悬浮预览，点击仍可呼出大码弹层 */
+  @media (hover: hover) and (pointer: fine) and (min-width: 760px) {
+    .qr-popover {
+      position: absolute;
+      top: calc(100% + 0.75rem);
+      left: 50%;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      width: 11.75rem;
+      padding: 0.9rem 0.9rem 0.85rem;
+      border-radius: var(--radius);
+      background: var(--paper-raised);
+      box-shadow:
+        0 0 0 1px var(--rule-strong),
+        var(--shadow-lg);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate(-50%, 6px) scale(0.97);
+      transition:
+        opacity 0.22s var(--ease-out),
+        transform 0.25s var(--ease-out),
+        visibility 0.22s;
+    }
+
+    .qr-popover::before {
+      content: '';
+      position: absolute;
+      top: -5px;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      background: var(--paper-raised);
+      box-shadow: -1px -1px 0 0 var(--rule-strong);
+      transform: translateX(-50%) rotate(45deg);
+    }
+
+    .qr-hero:hover .qr-popover {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0) scale(1);
+    }
+
+    .qr-hero:has(+ .qr-dialog[open]) .qr-popover {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  .qr-popover-hint {
+    font-size: 0.78rem;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    text-align: center;
+  }
+
+  /* ---------- 总览页卡片右上角快捷扫码按钮 ---------- */
+  .qr-fab {
+    position: absolute;
+    top: 0.9rem;
+    right: 0.9rem;
+    z-index: 2;
+    display: inline-grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: var(--paper-raised);
+    color: var(--ink-soft);
+    box-shadow:
+      0 0 0 1px var(--rule),
+      var(--shadow-sm);
+    cursor: pointer;
+    transition:
+      color 0.2s,
+      box-shadow 0.25s,
+      transform 0.25s var(--ease-out),
+      background-color 0.2s;
+  }
+
+  .qr-fab:hover {
+    color: var(--accent);
+    box-shadow:
+      0 0 0 1px var(--accent-line),
+      var(--shadow-sm);
+    transform: scale(1.06);
+  }
+
+  .qr-fab:active {
+    transform: scale(0.95);
+  }
+
+  .qr-fab :global(.qr-fab-icon) {
+    width: 1.05rem;
+    height: 1.05rem;
+  }
+
+  /* ---------- 二维码纯白底框 ---------- */
+  .qr-frame {
+    position: relative;
+    background: var(--qr-bg);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 0 0 1px var(--rule);
+    overflow: hidden;
+  }
+
+  .qr-frame :global(svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .qr-frame-sm {
+    width: 9.25rem;
+    height: 9.25rem;
+    padding: 0.3rem;
+  }
+
+  .qr-frame-lg {
+    width: 13rem;
+    height: 13rem;
+    padding: 0.45rem;
+    box-shadow:
+      0 0 0 1px var(--rule),
+      var(--shadow-sm);
+  }
+
+  /* ---------- 原生模态弹层 ---------- */
+  .qr-dialog {
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    max-width: calc(100vw - 2rem);
+    width: 22rem;
+    overflow: visible;
+  }
+
+  .qr-dialog::backdrop {
+    background: var(--backdrop);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .qr-dialog[open] .qr-sheet {
+    animation: qr-pop 0.28s var(--ease-out) both;
+  }
+
+  @keyframes qr-pop {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.97);
+    }
+  }
+
+  .qr-sheet {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.75rem 1.5rem 1.5rem;
+    border-radius: calc(var(--radius) + 8px);
+    background: var(--paper-raised);
+    box-shadow:
+      0 0 0 1px var(--rule-strong),
+      var(--shadow-lg);
+    text-align: center;
+  }
+
+  .qr-close {
+    position: absolute;
+    top: 0.9rem;
+    right: 0.9rem;
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: var(--paper-sunken);
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: color 0.2s, background-color 0.2s;
+  }
+
+  .qr-close:hover {
+    color: var(--ink);
+    background: var(--rule);
+  }
+
+  .qr-close :global(.qr-close-icon) {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .qr-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+    padding-inline: 1.25rem;
+  }
+
+  .qr-app-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 22.5%;
+    box-shadow:
+      0 0 0 0.5px var(--rule-strong),
+      var(--icon-shadow);
+  }
+
+  .qr-app-meta h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  .qr-app-meta p {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+
+  .qr-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    width: 100%;
+    padding: 1.25rem 1rem 1rem;
+    border-radius: var(--radius);
+    background:
+      radial-gradient(80% 90% at 50% 0%, var(--accent-soft), transparent 75%),
+      var(--paper-sunken);
+  }
+
+  .qr-hint {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    max-width: 16rem;
+  }
+
+  .qr-store-link {
+    width: 100%;
+    justify-content: center;
+  }
+</style>
