@@ -57,6 +57,11 @@ const app: AppConfig = {
       },
     },
   ],
+  guideGroups: [
+    { key: 'start', name: { zh: '拍下并贴上', en: 'Capture and stick' } },
+    { key: 'revisit', name: { zh: '翻回与寻找', en: 'Revisit and find' } },
+    { key: 'share', name: { zh: '收藏、分享与同步', en: 'Reuse, share and sync' } },
+  ],
   contactEmail: 'hongsikunjob@gmail.com',
 };
 
